@@ -58,7 +58,7 @@
 ## 相关仓库
 
 - [ai-tools-network-guide](https://github.com/guanhanli37-del/ai-tools-network-guide)：ChatGPT / Gemini / Cursor / Claude Code 等 AI 工具的连接与报错排查（Claude 账号需自备，限 Anthropic 支持的国家/地区使用）
-- [cloud-dev-environment-guide](https://github.com/guanhanli37-del/cloud-dev-environment-guide)：浏览器打开即用、固定 IP 的远程开发环境
+- [cloud-dev-environment-guide](https://github.com/guanhanli37-del/cloud-dev-environment-guide)：浏览器打开即用、预装 AI 编程工具的 Windows 远程电脑
 
 ## 推荐线路：云起机场
 
